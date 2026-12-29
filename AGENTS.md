@@ -10,6 +10,7 @@ dataset. Built on [perch-hoplite](https://github.com/google-research/perch-hopli
 | Path | What it is |
 | --- | --- |
 | `perch-analyzer/` | The Python package. **This is the project.** |
+| `agile-review/` | Separate package: targeted review for occupancy models. See its README. |
 | `perch-analyzer-docs/` | Docusaurus user documentation. Update it when CLI flags or GUI pages change. |
 | `legacy/` | The previous Next.js + Firebase implementation. Not maintained; do not extend. |
 
